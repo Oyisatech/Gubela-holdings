@@ -434,6 +434,24 @@ Strategy. Transformation. Growth.
 </footer>
 
 </main>
+  <div id="magazinePopup" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.75); z-index:99999; justify-content:center; align-items:center;">
+  <div style="background:white; padding:30px; border-radius:12px; max-width:420px; text-align:center; margin:20px;">
+    <h3 style="color:#101E35;">Gubela Corporate Magazine</h3>
+    <p style="color:#596477;margin:10px 0;"><b>Volume 01 | 2026</b></p>
+    <p style="color:#596477;">This edition is currently <b>in progress</b>.</p>
+    <p style="color:#596477;margin-top:10px;">Stay tuned — it will be live very soon.</p>
+    <button onclick="closeMagazinePopup()" style="background:#C9A45C; color:#101E35; padding:13px 25px; border:none; border-radius:5px; cursor:pointer; font-weight:bold; margin-top:15px;">BACK TO HOME</button>
+  </div>
+</div>
+
+<script>
+function openMagazinePopup() {
+  document.getElementById('magazinePopup').style.display = 'flex';
+}
+function closeMagazinePopup() {
+  document.getElementById('magazinePopup').style.display = 'none';
+}
+</script>
 </body>
 </html>
 
