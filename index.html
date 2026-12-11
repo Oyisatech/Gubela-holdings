@@ -233,9 +233,181 @@ footer a{color:var(--gold)}
 <a class="partner" href="https://smartsyncsa.co.za" target="_blank"><img src="smartsync-logo.jpg" alt="SmartSync" style="width:110px;height:auto;display:block;margin:0 auto 8px;">SmartSync<small>Technology & Automation</small></a>
 </div>
 </div><p style="color:var(--text);font-size:12px;margin-top:22px">Partner logos and links are shown as confirmed by Gubela Holdings.</p></div></section>
-<section id="clients" style="background:#F8F7F3;text-align:center"><div class="container"><div class="section-label">Our Clients</div><h2>Our <span>Clients</span></h2><p class="intro" style="margin:auto;">Trusted by businesses we walk with — from advisory to transformation.</p><div class="partner-list"><a class="partner" href="https://oyisatech.github.io" target="_blank">OyisaTech<small>Technology Solutions</small></a><a class="partner" href="https://www.tsmconsulting.co.za" target="_blank">TSM System Consulting (Pty) Ltd<small>IT advisory, systems consulting, technology enablement and digital solutions</small></a></div></div></section>
-<section id="contact" class="contact">
-<div class="container">
+
+<style>
+/* GUBELA HOLDINGS - CLIENTS */
+#clients {
+  background: #F8F7F3;
+  text-align: center;
+  padding: 75px 8%;
+}
+
+#clients .clients-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+  max-width: 950px;
+  margin: 42px auto 0;
+}
+
+#clients .client-card {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  text-decoration: none;
+  border: 1px solid rgba(16, 28, 53, 0.09);
+  box-shadow: 0 8px 28px rgba(16, 28, 53, 0.07);
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+#clients .client-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 35px rgba(16, 28, 53, 0.13);
+}
+
+#clients .client-image {
+  width: 100%;
+  height: 230px;
+  overflow: hidden;
+  background: #101827;
+}
+
+#clients .client-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform .4s ease;
+}
+
+#clients .client-card:hover .client-image img {
+  transform: scale(1.04);
+}
+
+#clients .client-info {
+  padding: 26px 22px 30px;
+  flex: 1;
+}
+
+#clients .client-info h3 {
+  color: #101c35;
+  font-size: 19px;
+  line-height: 1.4;
+  margin: 0 0 12px;
+}
+
+#clients .client-info p {
+  color: #667085;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+#clients .client-link {
+  display: inline-block;
+  margin-top: 19px;
+  color: #A78340;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 650px) {
+  #clients {
+    padding: 55px 5%;
+  }
+
+  #clients .clients-grid {
+    grid-template-columns: 1fr;
+    gap: 23px;
+    margin-top: 30px;
+  }
+
+  #clients .client-image {
+    height: 210px;
+  }
+
+  #clients .client-info {
+    padding: 23px 18px 26px;
+  }
+}
+</style>
+
+<section id="clients">
+  <div class="container">
+
+    <div class="section-label">OUR CLIENTS</div>
+
+    <h2>Our <span>Clients</span></h2>
+
+    <p class="intro" style="margin:auto;">
+      Trusted by businesses we walk with — from advisory to transformation.
+    </p>
+
+    <div class="clients-grid">
+
+      <!-- OYISATECH -->
+      <a class="client-card"
+         href="https://oyisatech.github.io"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="client-image">
+          <img
+            src="images/oyisatech-logo.png"
+            alt="OyisaTech company logo"
+            loading="lazy">
+        </div>
+
+        <div class="client-info">
+          <h3>OyisaTech</h3>
+
+          <p>
+            Technology Solutions
+          </p>
+
+          <span class="client-link">
+            VISIT WEBSITE →
+          </span>
+        </div>
+
+      </a>
+
+      <!-- TSM SYSTEM CONSULTING -->
+      <a class="client-card"
+         href="https://www.tsmconsulting.co.za"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="client-image">
+          <img
+            src="images/tsm-logo.jpg"
+            alt="TSM Systems Consulting company logo"
+            loading="lazy">
+        </div>
+
+        <div class="client-info">
+          <h3>TSM System Consulting (Pty) Ltd</h3>
+
+          <p>
+            IT advisory, systems consulting,
+            technology enablement and digital solutions
+          </p>
+
+          <span class="client-link">
+            VISIT WEBSITE →
+          </span>
+        </div>
+
+      </a>
+
+    </div>
+  </div>
+ </section>
+ 
 
 <!-- CONTACT & BOOKING SECTION -->
 <section id="contact" style="
